@@ -17,7 +17,8 @@ const swaggerOptions = {
       version: "1.0.0",
       description: "Server.js orqali ishlovchi API",
     },
-    servers: [{ url: "http://localhost:5000" },{url:"https://muh-1cws.onrender.com"}],
+    servers: [{ url: "http://localhost:5000" },
+      {url:"https://muh-1cws.onrender.com" , description:'porno url'}],
   },
  
   apis: [path.join(__dirname, "server.js")], 
